@@ -123,7 +123,3 @@ Assets/
 **Menús del editor** (**FICCT > Simulacro**), en orden: 1. Hornear NavMesh · 2. Colocar personas · 3. Verificar rutas · 4. Ajustar límites y alarma · 5. Preparar incendio y emergencia · 6. Colocar gatos.
 
 ---
-
-## Autor
-
-**Oscar Diego Arancibia Merlos** – Ingeniería Informática, FICCT – UAGRM.
